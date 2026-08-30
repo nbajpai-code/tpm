@@ -11,6 +11,12 @@
 - [Career Matrix & Progression](#career-matrix--progression)
 - [Core Competencies](#core-competencies)
 - [Repository Index & Guides](#repository-index--guides)
+  - [Technical Domains](#1-technical-domains)
+  - [Program Execution Playbook](#2-program-execution-playbook)
+  - [Priority Management](#3-priority-management)
+  - [AI Domain Resources](#4-ai-domain-resources)
+  - [Reusable Templates & Tooling](#5-reusable-templates--tooling)
+  - [Career & Interview Preparation](#6-career--interview-preparation)
 - [Curated External Resources](#curated-external-resources)
   - [Recommended Books](#recommended-books)
   - [Industry Blogs & Newsletters](#industry-blogs--newsletters)
@@ -121,7 +127,25 @@ Navigate to specific domains and tools within this repository:
 ### 2. Program Execution Playbook
 - 🔄 **[Execution Methodologies & Frameworks Guide](domains/execution_methodologies.md)** — Best practices for managing the program lifecycle, selecting Agile/Kanban frameworks, mapping critical paths, and mitigating program risks.
 
-### 3. Reusable Templates & Tooling
+### 3. Priority Management
+- 🎯 **[Priority Management — Comprehensive Guide](domains/priority_management.md)** — RICE, ICE, MoSCoW, Kano, WSJF, Cost of Delay, OKR alignment, anti-patterns, and AI-program-specific priority tradeoffs.
+
+### 4. AI Domain Resources
+
+A comprehensive set of deep-dive guides on AI/ML roles and techniques, written for TPMs, engineers, and practitioners building AI systems.
+
+| Guide | Summary |
+| :--- | :--- |
+| 🤖 **[AI Domain Index](domains/ai/README.md)** | Overview, topic map, and foundational papers |
+| ✍️ **[Prompt Engineering](domains/ai/prompt_engineering.md)** | Zero-shot, few-shot, CoT, ToT, ReAct, COSTAR, DSPy, safety, evaluation |
+| 🧩 **[Task Decomposition](domains/ai/task_decomposition.md)** | Agentic planning, LangGraph, AutoGen, CrewAI, tool use, failure modes |
+| 🔍 **[Retrieval-Augmented Generation (RAG)](domains/ai/retrieval_augmented_generation.md)** | Architecture, chunking, vector DBs, hybrid search, advanced RAG, RAGAS eval |
+| 🏗️ **[Pre-Training](domains/ai/pre_training.md)** | Data pipelines, tokenization, scaling laws, distributed training, compute economics |
+| 🎓 **[Post-Training](domains/ai/post_training.md)** | SFT, RLHF, PPO, DPO, Constitutional AI, safety alignment, 3H framework |
+| 🔧 **[Fine-Tuning](domains/ai/fine_tuning.md)** | LoRA, QLoRA, PEFT, Adapters, dataset prep, catastrophic forgetting, deployment |
+| 🌐 **[Emerging AI Roles](domains/ai/emerging_ai_roles.md)** | AI/ML Engineer, Safety Engineer, Evals Engineer, AI TPM, Applied Scientist, career maps |
+
+### 5. Reusable Templates & Tooling
 A set of production-ready markdown templates to copy and use in your day-to-day work:
 - 📑 **[Project Charter](templates/project_charter.md)** — Initialize your program, align stakeholders, and define clear goals/scope.
 - 🚦 **[Weekly Status Report](templates/status_report.md)** — Structure status updates (Plans, Progress, Problems) with clear metrics.
@@ -129,7 +153,7 @@ A set of production-ready markdown templates to copy and use in your day-to-day 
 - ⚠️ **[Risk Register & Mitigation Log](templates/risk_register.md)** — Track risks, quantify impact/probability, and record active mitigations.
 - 🔍 **[Post-Mortem & Retrospective Guide](templates/retrospective.md)** — Run constructive, blameless reviews to improve team velocity.
 
-### 4. Career & Interview Preparation
+### 6. Career & Interview Preparation
 - 💼 **[TPM Interview Prep & Study Roadmap](interview_prep.md)** — Strategies and practice resources for passing technical, program management, behavioral, and Fermi estimation interview rounds.
 
 ---
@@ -178,6 +202,6 @@ This reference playbook is licensed under the Creative Commons Attribution 4.0 I
 
 ---
 
-**Last Updated**: July 2026
+**Last Updated**: August 2026
 
 **Maintained by**: [@nbajpai-code](https://github.com/nbajpai-code)
