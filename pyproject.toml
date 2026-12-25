@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tpmkit-ops"
+version = "1.0.0"
+description = "Technical Program Management PERT/CPM Critical Path Scheduler and RAID Launch Scorer"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+tpmkit-cli = "tpmkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tpmkit*"]
